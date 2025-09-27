@@ -17,8 +17,8 @@ type AuthContextType = {
 export default function Navbar() {
   const auth = useContext(AuthContext) as AuthContextType;
   const user = auth?.user ?? null;
-  const logout: (() => void) = typeof auth?.logout === 'function' ? auth.logout : () => {};
-  const logout: (() => void) = typeof auth?.logout === 'function' ? auth.logout : () => {};
+  const logout: (() => void) = typeof auth?.logout === 'function' ? auth.logout : () => { };
+  const logout: (() => void) = typeof auth?.logout === 'function' ? auth.logout : () => { };
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement | null>(null);
@@ -57,7 +57,7 @@ export default function Navbar() {
               <Waves className="h-8 w-8 animate-float" />
               <div className="absolute inset-0 bg-primary-foreground/20 rounded-full animate-ripple"></div>
             </div>
-            <span className="text-xl font-bold">OceanGuard</span>
+            <span className="text-xl font-bold">BlueSense</span>
           </Link>
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => {
@@ -69,7 +69,7 @@ export default function Navbar() {
                   className={`flex items-center space-x-2 px-3 py-2 rounded-lg transition-all ${isActive(item.path)
                     ? 'bg-primary-foreground/20 text-primary-foreground'
                     : 'text-primary-foreground/70 hover:text-primary-foreground hover:bg-primary-foreground/10'
-                  }`}
+                    }`}
                 >
                   <Icon className="h-4 w-4" />
                   <span className="font-medium">{item.label}</span>
@@ -164,7 +164,7 @@ export default function Navbar() {
                       className={`flex items-center space-x-3 px-4 py-3 rounded-lg transition-all ${isActive(item.path)
                         ? 'bg-primary text-primary-foreground'
                         : 'hover:bg-accent'
-                      }`}
+                        }`}
                     >
                       <Icon className="h-5 w-5" />
                       <span className="font-medium">{item.label}</span>

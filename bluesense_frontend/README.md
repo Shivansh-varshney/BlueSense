@@ -1,6 +1,6 @@
-# OceanGuard Frontend
+# BlueSense Frontend
 
-OceanGuard is a modern web platform for crowdsourced ocean hazard reporting, verification, and analytics. Built with React, Vite, TypeScript, TailwindCSS, and shadcn/ui, it empowers citizens, volunteers, and officials to protect coastal communities through real-time data and collaboration.
+BlueSense is a modern web platform for crowdsourced ocean hazard reporting, verification, and analytics. Built with React, Vite, TypeScript, TailwindCSS, and shadcn/ui, it empowers citizens, volunteers, and officials to protect coastal communities through real-time data and collaboration.
 
 ## Features
 

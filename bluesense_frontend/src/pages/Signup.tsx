@@ -43,7 +43,7 @@ export default function Signup({ setIsAuthenticated }) {
           <div className="flex justify-center">
             <img src="/favicon.ico" alt="" className="h-40 w-40" />
           </div>
-          <h1 className="text-4xl text-muted-foreground font-bold mb-4">Welcome to OceanGuard</h1>
+          <h1 className="text-4xl text-muted-foreground font-bold mb-4">Welcome to BlueSense</h1>
           <p className="text-lg text-muted-foreground opacity-90">
             Uniting communities and technology against ocean hazards.
           </p>

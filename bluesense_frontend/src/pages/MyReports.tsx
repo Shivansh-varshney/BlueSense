@@ -3,7 +3,7 @@ import { useAuth } from "../hooks/useAuth";
 
 type Report = { id: string; userId: string; title: string; description?: string; date: string };
 
-const REPORT_KEY = "oceanguard_reports";
+const REPORT_KEY = "BlueSense_reports";
 
 export default function MyReports() {
   const { user } = useAuth();
